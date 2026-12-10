@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2215-find-the-difference-of-two-arrays](https://github.com/priyanshub001/Dsa-Practice/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2256-minimum-average-difference](https://github.com/priyanshub001/Dsa-Practice/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/priyanshub001/Dsa-Practice/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2295-replace-elements-in-an-array](https://github.com/priyanshub001/Dsa-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/priyanshub001/Dsa-Practice/tree/master/2301-match-substring-after-replacement) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/priyanshub001/Dsa-Practice/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/priyanshub001/Dsa-Practice/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -254,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0566-reshape-the-matrix](https://github.com/priyanshub001/Dsa-Practice/tree/master/0566-reshape-the-matrix) |
 | [0844-backspace-string-compare](https://github.com/priyanshub001/Dsa-Practice/tree/master/0844-backspace-string-compare) |
 | [0867-transpose-matrix](https://github.com/priyanshub001/Dsa-Practice/tree/master/0867-transpose-matrix) |
+| [2295-replace-elements-in-an-array](https://github.com/priyanshub001/Dsa-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2553-separate-the-digits-in-an-array](https://github.com/priyanshub001/Dsa-Practice/tree/master/2553-separate-the-digits-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/priyanshub001/Dsa-Practice/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/priyanshub001/Dsa-Practice/tree/master/3360-stone-removal-game) |
@@ -538,6 +540,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/priyanshub001/Dsa-Practice/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/priyanshub001/Dsa-Practice/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/priyanshub001/Dsa-Practice/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2295-replace-elements-in-an-array](https://github.com/priyanshub001/Dsa-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/priyanshub001/Dsa-Practice/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/priyanshub001/Dsa-Practice/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/priyanshub001/Dsa-Practice/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
