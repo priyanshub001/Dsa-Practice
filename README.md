@@ -275,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/priyanshub001/Dsa-Practice/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/priyanshub001/Dsa-Practice/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/priyanshub001/Dsa-Practice/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/priyanshub001/Dsa-Practice/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/priyanshub001/Dsa-Practice/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/priyanshub001/Dsa-Practice/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/priyanshub001/Dsa-Practice/tree/master/0371-sum-of-two-integers) |
@@ -1030,4 +1031,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/priyanshub001/Dsa-Practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/priyanshub001/Dsa-Practice/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
