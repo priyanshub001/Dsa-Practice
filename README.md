@@ -596,6 +596,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/priyanshub001/Dsa-Practice/tree/master/0035-search-insert-position) |
 | [0209-minimum-size-subarray-sum](https://github.com/priyanshub001/Dsa-Practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/priyanshub001/Dsa-Practice/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/priyanshub001/Dsa-Practice/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/priyanshub001/Dsa-Practice/tree/master/0367-valid-perfect-square) |
 | [0704-binary-search](https://github.com/priyanshub001/Dsa-Practice/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/priyanshub001/Dsa-Practice/tree/master/1004-max-consecutive-ones-iii) |
@@ -1062,4 +1063,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/priyanshub001/Dsa-Practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/priyanshub001/Dsa-Practice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
